@@ -11,8 +11,28 @@ public class Customer {
     private boolean active;
     private List<Dish> dishes = new ArrayList<>();
 
+    public Long getId() {
+        return id;
+    }
+
+    public List<Dish> getDishes() {
+        return dishes;
+    }
+
+    public boolean isActive() {
+        return active;
+    }
+
     public void setId(Long id) {
         this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setActive(boolean active) {
+        this.active = active;
     }
 
     public void setName(String name) {

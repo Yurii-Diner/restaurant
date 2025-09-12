@@ -13,6 +13,23 @@ public class Dish {
         return title;
     }
 
+    public Long getId() {
+        return id;
+    }
+
+    public boolean isActive() {
+        return active;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
+    public void setActive(boolean active) {
+        this.active = active;
+    }
+
+
     public void setId(Long id) {
         this.id = id;
     }
