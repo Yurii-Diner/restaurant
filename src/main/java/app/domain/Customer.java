@@ -11,6 +11,10 @@ public class Customer {
     private boolean active;
     private List<Dish> dishes = new ArrayList<>();
 
+    public Customer(String name) {
+        this.name = name;
+    }
+
     public Long getId() {
         return id;
     }
