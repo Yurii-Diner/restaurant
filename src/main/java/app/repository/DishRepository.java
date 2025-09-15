@@ -14,7 +14,7 @@ public class DishRepository {
 
     //Сорхранить
     public Dish save(Dish dish) {
-        dish.setId(+maxId);
+        dish.setId(++maxId);
         database.put(maxId, dish);
         return dish;
     }
