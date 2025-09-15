@@ -39,7 +39,7 @@ public class CustomerController {
         service.deleteByName(name);
     }
 //    Восстановить удалённого покупателя в базе данных по его идентификатору.
-    public void resotoreById(Long id){
+    public void restoreById(Long id){
         service.restoreById(id);
     }
 //    Вернуть общее количество покупателей в базе данных (активных).
